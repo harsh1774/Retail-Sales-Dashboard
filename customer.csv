@@ -1,0 +1,121 @@
+﻿CustomerID,CustomerName,City,State,Segment
+C0001,Customer 001,Ahmedabad,Gujarat,Corporate
+C0002,Customer 002,Delhi,Delhi,Consumer
+C0003,Customer 003,Delhi,Delhi,Consumer
+C0004,Customer 004,Delhi,Delhi,Corporate
+C0005,Customer 005,Udaipur,Rajasthan,Consumer
+C0006,Customer 006,Pune,Maharashtra,Consumer
+C0007,Customer 007,Chennai,Tamil Nadu,Corporate
+C0008,Customer 008,Delhi,Delhi,Consumer
+C0009,Customer 009,Hyderabad,Telangana,Corporate
+C0010,Customer 010,Mumbai,Maharashtra,Corporate
+C0011,Customer 011,Delhi,Delhi,Corporate
+C0012,Customer 012,Pune,Maharashtra,Small Business
+C0013,Customer 013,Chennai,Tamil Nadu,Small Business
+C0014,Customer 014,Jaipur,Rajasthan,Consumer
+C0015,Customer 015,Ahmedabad,Gujarat,Small Business
+C0016,Customer 016,Hyderabad,Telangana,Consumer
+C0017,Customer 017,Hyderabad,Telangana,Consumer
+C0018,Customer 018,Delhi,Delhi,Corporate
+C0019,Customer 019,Mumbai,Maharashtra,Corporate
+C0020,Customer 020,Kolkata,West Bengal,Corporate
+C0021,Customer 021,Ahmedabad,Gujarat,Consumer
+C0022,Customer 022,Pune,Maharashtra,Corporate
+C0023,Customer 023,Kolkata,West Bengal,Corporate
+C0024,Customer 024,Delhi,Delhi,Consumer
+C0025,Customer 025,Chennai,Tamil Nadu,Consumer
+C0026,Customer 026,Mumbai,Maharashtra,Corporate
+C0027,Customer 027,Chennai,Tamil Nadu,Consumer
+C0028,Customer 028,Bengaluru,Karnataka,Corporate
+C0029,Customer 029,Pune,Maharashtra,Consumer
+C0030,Customer 030,Pune,Maharashtra,Consumer
+C0031,Customer 031,Jaipur,Rajasthan,Consumer
+C0032,Customer 032,Ahmedabad,Gujarat,Corporate
+C0033,Customer 033,Udaipur,Rajasthan,Consumer
+C0034,Customer 034,Jaipur,Rajasthan,Small Business
+C0035,Customer 035,Pune,Maharashtra,Consumer
+C0036,Customer 036,Pune,Maharashtra,Consumer
+C0037,Customer 037,Udaipur,Rajasthan,Corporate
+C0038,Customer 038,Mumbai,Maharashtra,Consumer
+C0039,Customer 039,Delhi,Delhi,Consumer
+C0040,Customer 040,Jaipur,Rajasthan,Consumer
+C0041,Customer 041,Hyderabad,Telangana,Corporate
+C0042,Customer 042,Pune,Maharashtra,Consumer
+C0043,Customer 043,Mumbai,Maharashtra,Consumer
+C0044,Customer 044,Chennai,Tamil Nadu,Consumer
+C0045,Customer 045,Jaipur,Rajasthan,Consumer
+C0046,Customer 046,Chennai,Tamil Nadu,Consumer
+C0047,Customer 047,Chennai,Tamil Nadu,Consumer
+C0048,Customer 048,Jaipur,Rajasthan,Consumer
+C0049,Customer 049,Hyderabad,Telangana,Consumer
+C0050,Customer 050,Mumbai,Maharashtra,Consumer
+C0051,Customer 051,Ahmedabad,Gujarat,Corporate
+C0052,Customer 052,Chennai,Tamil Nadu,Consumer
+C0053,Customer 053,Pune,Maharashtra,Small Business
+C0054,Customer 054,Pune,Maharashtra,Consumer
+C0055,Customer 055,Pune,Maharashtra,Consumer
+C0056,Customer 056,Hyderabad,Telangana,Consumer
+C0057,Customer 057,Jaipur,Rajasthan,Consumer
+C0058,Customer 058,Kolkata,West Bengal,Consumer
+C0059,Customer 059,Jaipur,Rajasthan,Consumer
+C0060,Customer 060,Delhi,Delhi,Consumer
+C0061,Customer 061,Hyderabad,Telangana,Consumer
+C0062,Customer 062,Udaipur,Rajasthan,Consumer
+C0063,Customer 063,Udaipur,Rajasthan,Consumer
+C0064,Customer 064,Udaipur,Rajasthan,Corporate
+C0065,Customer 065,Hyderabad,Telangana,Small Business
+C0066,Customer 066,Mumbai,Maharashtra,Corporate
+C0067,Customer 067,Udaipur,Rajasthan,Consumer
+C0068,Customer 068,Jaipur,Rajasthan,Corporate
+C0069,Customer 069,Delhi,Delhi,Consumer
+C0070,Customer 070,Pune,Maharashtra,Consumer
+C0071,Customer 071,Mumbai,Maharashtra,Consumer
+C0072,Customer 072,Mumbai,Maharashtra,Consumer
+C0073,Customer 073,Jaipur,Rajasthan,Corporate
+C0074,Customer 074,Chennai,Tamil Nadu,Consumer
+C0075,Customer 075,Hyderabad,Telangana,Consumer
+C0076,Customer 076,Udaipur,Rajasthan,Consumer
+C0077,Customer 077,Delhi,Delhi,Consumer
+C0078,Customer 078,Delhi,Delhi,Small Business
+C0079,Customer 079,Pune,Maharashtra,Consumer
+C0080,Customer 080,Bengaluru,Karnataka,Small Business
+C0081,Customer 081,Chennai,Tamil Nadu,Corporate
+C0082,Customer 082,Kolkata,West Bengal,Consumer
+C0083,Customer 083,Ahmedabad,Gujarat,Consumer
+C0084,Customer 084,Ahmedabad,Gujarat,Corporate
+C0085,Customer 085,Chennai,Tamil Nadu,Consumer
+C0086,Customer 086,Udaipur,Rajasthan,Consumer
+C0087,Customer 087,Kolkata,West Bengal,Consumer
+C0088,Customer 088,Chennai,Tamil Nadu,Consumer
+C0089,Customer 089,Ahmedabad,Gujarat,Consumer
+C0090,Customer 090,Kolkata,West Bengal,Consumer
+C0091,Customer 091,Ahmedabad,Gujarat,Consumer
+C0092,Customer 092,Udaipur,Rajasthan,Consumer
+C0093,Customer 093,Ahmedabad,Gujarat,Small Business
+C0094,Customer 094,Ahmedabad,Gujarat,Consumer
+C0095,Customer 095,Bengaluru,Karnataka,Consumer
+C0096,Customer 096,Pune,Maharashtra,Corporate
+C0097,Customer 097,Hyderabad,Telangana,Small Business
+C0098,Customer 098,Mumbai,Maharashtra,Corporate
+C0099,Customer 099,Chennai,Tamil Nadu,Consumer
+C0100,Customer 100,Delhi,Delhi,Consumer
+C0101,Customer 101,Jaipur,Rajasthan,Consumer
+C0102,Customer 102,Chennai,Tamil Nadu,Consumer
+C0103,Customer 103,Mumbai,Maharashtra,Consumer
+C0104,Customer 104,Mumbai,Maharashtra,Consumer
+C0105,Customer 105,Hyderabad,Telangana,Consumer
+C0106,Customer 106,Ahmedabad,Gujarat,Consumer
+C0107,Customer 107,Bengaluru,Karnataka,Corporate
+C0108,Customer 108,Bengaluru,Karnataka,Corporate
+C0109,Customer 109,Chennai,Tamil Nadu,Consumer
+C0110,Customer 110,Kolkata,West Bengal,Corporate
+C0111,Customer 111,Ahmedabad,Gujarat,Consumer
+C0112,Customer 112,Bengaluru,Karnataka,Consumer
+C0113,Customer 113,Kolkata,West Bengal,Corporate
+C0114,Customer 114,Udaipur,Rajasthan,Consumer
+C0115,Customer 115,Jaipur,Rajasthan,Consumer
+C0116,Customer 116,Kolkata,West Bengal,Consumer
+C0117,Customer 117,Mumbai,Maharashtra,Consumer
+C0118,Customer 118,Ahmedabad,Gujarat,Consumer
+C0119,Customer 119,Pune,Maharashtra,Consumer
+C0120,Customer 120,Jaipur,Rajasthan,Consumer

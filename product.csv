@@ -1,0 +1,13 @@
+﻿ProductID,ProductName,Category,UnitPrice
+P001,Laptop,Electronics,52000
+P002,Smartphone,Electronics,24000
+P003,Headphones,Electronics,2200
+P004,Office Chair,Furniture,6800
+P005,Desk,Furniture,9500
+P006,Notebook Pack,Stationery,180
+P007,Printer,Electronics,12500
+P008,Water Bottle,Accessories,450
+P009,Backpack,Accessories,1600
+P010,Desk Lamp,Furniture,1300
+P011,Pen Set,Stationery,250
+P012,Monitor,Electronics,14500
